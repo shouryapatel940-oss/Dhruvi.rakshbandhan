@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Raksha Bandhan Dhruvi 💖</title>
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0; min-height:100vh; overflow-x:hidden;
+  font-family:system-ui,-apple-system,"Noto Sans Gujarati",sans-serif;
+  background:linear-gradient(135deg,#fff1f7,#ffe0ec,#fff8ed);
+  color:#5b2037; text-align:center;
+}
+.petal{position:fixed;top:-30px;font-size:22px;animation:fall linear infinite;z-index:0}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+.card{
+  position:relative;z-index:2; width:min(92%,650px); margin:7vh auto;
+  padding:38px 24px; border-radius:30px;
+  background:rgba(255,255,255,.78); backdrop-filter:blur(12px);
+  box-shadow:0 18px 60px rgba(139,35,78,.18);
+  border:1px solid rgba(255,255,255,.8);
+}
+.rakhi{font-size:76px;animation:pulse 1.8s infinite}
+@keyframes pulse{50%{transform:scale(1.08)}}
+h1{font-size:clamp(34px,9vw,62px);margin:8px 0;color:#c52e68}
+h2{font-size:25px;margin:8px 0 20px}
+.message{font-size:19px;line-height:1.8;margin:20px auto;max-width:520px}
+.name{color:#9d2454;font-weight:800}
+button{
+  border:0;padding:14px 24px;border-radius:999px;font-size:17px;font-weight:700;
+  background:#c52e68;color:white;cursor:pointer;box-shadow:0 8px 20px rgba(197,46,104,.25)
+}
+#surprise{display:none;margin-top:24px;padding:20px;border-radius:20px;background:#fff0f5;font-size:18px;line-height:1.7}
+.footer{margin-top:25px;font-size:14px;opacity:.7}
+</style>
+</head>
+<body>
+<script>
+const symbols=["🌸","💖","✨","🌷","🎀","🪷"];
+for(let i=0;i<18;i++){
+  const s=document.createElement("div");
+  s.className="petal"; s.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+  s.style.left=Math.random()*100+"vw";
+  s.style.animationDuration=(5+Math.random()*7)+"s";
+  s.style.animationDelay=(-Math.random()*10)+"s";
+  document.body.appendChild(s);
+}
+</script>
+
+<main class="card">
+  <div class="rakhi">🪢</div>
+  <div style="font-size:18px">For my wonderful sister</div>
+  <h1>Happy Raksha Bandhan</h1>
+  <h2>💖 <span class="name">Dhruvi Patel</span> 💖</h2>
+
+  <p class="message">
+    Dear Dhruvi,<br>
+    તું માત્ર મારી બહેન નથી, પણ મારી lifeની એક બહુ ખાસ વ્યક્તિ છે. 🥰<br>
+    આપણી નાની-નાની મસ્તી, હસવું અને memories હંમેશા special રહેશે.
+    <br><br>
+    આ Raksha Bandhan પર બસ એટલું જ કહેવું છે—
+    <b>હંમેશા ખુશ રહેજે અને આવી જ સુંદર smile રાખજે! 🌸</b>
+  </p>
+
+  <button onclick="showSurprise()">🎁 Click for a Surprise</button>
+  <div id="surprise">
+    🌷 <b>Dhruvi, You Are The Best Sister! 💕</b><br>
+    તારી સાથેની દરેક memory priceless છે.  
+    Happy Raksha Bandhan! 🪢✨
+  </div>
+
+  <div class="footer">Made with ❤️ by your brother Shourya Patel</div>
+</main>
+
+<script>
+function showSurprise(){
+  document.getElementById("surprise").style.display="block";
+  document.querySelector("button").textContent="💖 Surprise Unlocked!";
+}
+</script>
+</body>
+</html>
